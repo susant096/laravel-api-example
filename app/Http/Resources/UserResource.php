@@ -18,7 +18,8 @@ class UserResource extends JsonResource
         return [
             'nama_lengkap' => $this->name,
             'email' => $this->email,
-            'dibuat' => $this->created_at?->format('Y-m-d')
+            'dibuat' => $this->created_at?->format('Y-m-d'),
+            'daftar_posts' => PostResource::collection($this->whenLoaded('posts'))
         ];
     }
 }

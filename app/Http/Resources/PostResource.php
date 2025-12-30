@@ -16,9 +16,9 @@ class PostResource extends JsonResource
     {
         // return parent::toArray($request);
         return [
-            'nama_lengkap' => $this->name,
-            'email' => $this->email,
-            'dibuat' => $this->created_at
+            'id' => $this->id,
+            'judul' => $this->title,
+            'konten' => $this->body
         ];
     }
 }
